@@ -4,6 +4,7 @@ Each of the downloading / downloaded entity is stored as json objects (in an arr
 // the object which contains the basic download object values
 {
   uuid: 'uuid',
+  url: 'https://somewebsite.com/video.mp4', //url of the media
   fileName: 'C:\Users\User\Music\Song.mp4', // full path to file
   size: 0, // e.g 459834 bytes converted to mb when displayed, full size of download
   lastTry: '17/05/2016 9:06 AM', // last attempt at downloading the file
