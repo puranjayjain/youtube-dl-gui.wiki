@@ -15,3 +15,4 @@ Each of the downloading / downloaded entity is stored as json objects (in an arr
 ```
 
 A `selected` Boolean is also added for the table on the download pages (each of them)
+**Note some internally used values are also used sometimes for that info and an always updated api refer [this](https://github.com/puranjayjain/youtube-dl-gui/blob/master/src/subviews/Addurl.js#L180)**
